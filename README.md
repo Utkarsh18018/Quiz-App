@@ -63,7 +63,8 @@ npm run build
 
 ## License
 
-Ashish Pandey
+Utkarsh Sharma
 ---
 
-Made with ❤️ by Ashish Pandey
+Made with ❤️ by Utkarsh Sharma
+
